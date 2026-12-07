@@ -17,7 +17,7 @@
     ],
     "require": {
         "php": ">=8.2",
-        "yahnis-elsts/plugin-update-checker": "^5.0"
+        "yahnis-elsts/plugin-update-checker": "^6"
     },
     "autoload": {
         "psr-4": {
