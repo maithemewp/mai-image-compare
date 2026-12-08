@@ -16,16 +16,15 @@
     "img-comparison-slider": "^8.0.7"
   },
   "devDependencies": {
-    "@wordpress/block-editor": "^17.1.0",
-    "@wordpress/blocks": "^16.0.0",
-    "@wordpress/components": "^40.1.0",
-    "@wordpress/core-data": "^8.0.0",
-    "@wordpress/data": "^10.55.0",
-    "@wordpress/element": "^8.7.0",
-    "@wordpress/i18n": "^6.28.0",
-    "@wordpress/scripts": "^32.6.0",
-    "playwright": "^1.63.0",
-    "pngjs": "^7.0.0",
-    "webpack-remove-empty-scripts": "^1.1.1"
+    "@wordpress/block-editor": "^20.2.0",
+    "@wordpress/blocks": "^17.3.0",
+    "@wordpress/components": "^45.1.0",
+    "@wordpress/core-data": "^9.3.0",
+    "@wordpress/data": "^11.3.0",
+    "@wordpress/element": "^10.3.0",
+    "@wordpress/i18n": "^7.3.0",
+    "@wordpress/scripts": "^37.3.0",
+    "playwright": "^1.65.2",
+    "pngjs": "^7.0.0"
   }
 }
