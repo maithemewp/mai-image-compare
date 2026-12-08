@@ -1,0 +1,13 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant MAI_IMAGE_COMPARE_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: inc/classes/Blocks.php
+
+		-
+			message: '#^Constant MAI_IMAGE_COMPARE_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: inc/classes/Plugin.php
