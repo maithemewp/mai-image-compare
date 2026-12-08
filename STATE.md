@@ -23,7 +23,7 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 ## Gotchas
 
 - The component's divider is one unbroken line inside its shadow DOM. Making it stop at the circle would mean hiding it and drawing our own, relying on internal overflow clipping. Rejected as fragile.
-- The fleet `.gitattributes` and `.distignore` no longer leave out `src/`, `webpack.config.js` or `composer.lock`, so those now ship. That is the agreed single fleet list.
+- The fleet `.gitattributes` and `.distignore` leave out `src/js/` but no longer `src/css/`, `webpack.config.js` or `composer.lock`, so those now ship. That is the agreed single fleet list.
 - On a site whose editor loads without the canvas iframe, the editor logs "the name img-comparison-slider has already been used with this registry". It happened with the old build too, and the block still works.
 - The handle filter output is not escaped (escaping strips SVG). It is code-only input.
 - A dev `composer install` writes dev packages into `vendor/composer/installed.json`. Run `composer install --no-dev && composer dump-autoload --no-dev` before committing vendor.
