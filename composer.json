@@ -26,10 +26,15 @@
     },
     "config": {
         "optimize-autoloader": true,
-        "sort-packages": true
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2"
+        }
     },
     "require-dev": {
-        "bizbudding/deployable-guard": "^1"
+        "bizbudding/deployable-guard": "^1",
+        "php-stubs/wordpress-stubs": "^7.1",
+        "phpstan/phpstan": "^2.4"
     },
     "scripts": {
         "install-git-hooks": [
@@ -40,6 +45,7 @@
         ],
         "post-update-cmd": [
             "@install-git-hooks"
-        ]
+        ],
+        "stan": "phpstan analyse --memory-limit=1G"
     }
 }
