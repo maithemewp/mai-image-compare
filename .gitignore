@@ -12,7 +12,6 @@
 !/vendor/yahnis-elsts/
 # Auto-regenerates with the current git ref, so tracking it dirties the tree
 # after every commit.
-/vendor/composer/installed.php
 
 # Node build tooling (dev-only). build/ output is committed (raw-tree deploy).
 /node_modules/
