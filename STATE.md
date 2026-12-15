@@ -16,7 +16,6 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 ## Verify
 
 - `node tests/e2e/frontend.mjs` and `node tests/e2e/editor.mjs` against the local site named in `tests/e2e/README.md`. The editor run leaves its "MIC Editor Test" post behind; delete it afterwards.
-- `zsh ~/Plugins/.agents/audit.sh mai-image-compare`: the only remaining line is the 10 dev advisories wp-scripts 37 pins.
 - `composer install && composer stan` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 
