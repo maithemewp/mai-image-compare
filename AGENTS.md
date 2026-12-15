@@ -76,3 +76,5 @@ hook skips itself when the dev binary is absent.
 
 ## Testing
 No PHPUnit suite yet. Verification is a headless Playwright run against the local site named in tests/e2e/README.md, covering the front end (drag, touch, keyboard, both directions, the filter interactions, mismatched sizes, conditional assets, CLS) and the editor (insert, media modal, preview upgrade, inspector, saved content).
+
+Follow the `mai-plugin-conventions` skill for layout, shared files and how the plugin is checked.
