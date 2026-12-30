@@ -23,6 +23,16 @@ declare( strict_types=1 );
 
 defined( 'ABSPATH' ) || exit;
 
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.2',
+		'Mai Image Compare'
+	)
+) {
+	return;
+}
+
 // Prevent double-loading when installed standalone AND bundled via Composer.
 if ( defined( 'MAI_IMAGE_COMPARE_VERSION' ) ) {
 	return;
